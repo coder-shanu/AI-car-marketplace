@@ -1,22 +1,24 @@
-# Full Stack AI Car Marketplace with Next JS, Supabase, Tailwind, Prisma, ArcJet, Shadcn UI Tutorial 🔥🔥
-## https://youtu.be/HyGi_SjQqV4
+# 🚗 AI Car Marketplace  
 
-![Vehiql(1)](https://github.com/user-attachments/assets/dee04576-f30e-4ab8-af7d-f4633621379c)
+A **Full Stack AI-powered Car Marketplace** built with **Next.js, Supabase, Tailwind CSS, Prisma, ArcJet, and Shadcn UI**.  
+This project integrates **Clerk authentication** and **Gemini AI** to provide an intelligent, modern, and seamless car marketplace experience.  
 
-### Make sure to create a `.env` file with following variables -
+---
 
-```
-DATABASE_URL=
-DIRECT_URL=
+## ⚡ Features
+- 🔐 **User Authentication** with Clerk  
+- 🛒 **Car Listings** with Supabase + Prisma  
+- 🤖 **AI-Powered Car Insights** using Gemini API  
+- 🎨 **Modern UI** built with Tailwind CSS & Shadcn UI  
+- 🛡 **Secure APIs** with ArcJet  
+- 📱 **Responsive & Clean Design**  
 
-NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY=
-CLERK_SECRET_KEY=
-NEXT_PUBLIC_CLERK_SIGN_IN_URL=/sign-in
-NEXT_PUBLIC_CLERK_SIGN_UP_URL=/sign-up
-NEXT_PUBLIC_CLERK_AFTER_SIGN_IN_URL=/onboarding
-NEXT_PUBLIC_CLERK_AFTER_SIGN_UP_URL=/onboarding
+---
 
-GEMINI_API_KEY=
+## 🛠 Tech Stack
+- **Frontend:** Next.js 14, Tailwind CSS, Shadcn UI  
+- **Backend:** Prisma ORM, Supabase (Postgres)  
+- **Auth:** Clerk Authentication  
+- **AI:** Gemini API  
+- **Security:** ArcJet  
 
-ARCJET_KEY=
-```
